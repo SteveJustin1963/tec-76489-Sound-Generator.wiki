@@ -18,10 +18,12 @@ void SendByte(byte b)
 }
 ```
 
+## convert to code 
+`sb.code`
+- sudo
+- forth
 
-sb.sudo
-sb.forth
----
+
 
 
 ## Ref
